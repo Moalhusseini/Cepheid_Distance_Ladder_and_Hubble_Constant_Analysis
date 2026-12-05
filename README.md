@@ -28,7 +28,6 @@ The analysis uses the SH0ES 2022 companion dataset provided by Högås and Mört
 - `SH0ES_Cepheid_Distance_Ladder_Extinction_Sensitivity_Analysis.ipynb` – Main research notebook.
 - `results/` – Exported numerical results (CSV).
 - `figures/` – Generated visualizations (PNG).
-- `docs/` – Research documentation.
 
 ## Reproducibility
 
